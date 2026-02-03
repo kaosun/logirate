@@ -1,3 +1,7 @@
 self.addEventListener("install", () => {
-  console.log("Service Worker installed");
+  self.skipWaiting();
+});
+
+self.addEventListener("activate", () => {
+  clients.claim();
 });
